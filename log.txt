@@ -1,0 +1,111 @@
+Script started on Fri Jun 12 21:37:07 2026
+[1m[7m%[27m[1m[0m                                                                              [0m[27m[24m[J(base) abhijit@Abhijits-iMac 002-git-practice % [K[?2004hggit init[?2004l
+[33mhint: Using 'master' as the name for the initial branch. This default branch name[m
+[33mhint: will change to "main" in Git 3.0. To configure the initial branch name[m
+[33mhint: to use in all of your new repositories, which will suppress this warning,[m
+[33mhint: call:[m
+[33mhint:[m
+[33mhint: 	git config --global init.defaultBranch <name>[m
+[33mhint:[m
+[33mhint: Names commonly chosen instead of 'master' are 'main', 'trunk' and[m
+[33mhint: 'development'. The just-created branch can be renamed via this command:[m
+[33mhint:[m
+[33mhint: 	git branch -m <name>[m
+[33mhint:[m
+[33mhint: Disable this message with "git config set advice.defaultBranchName false"[m
+Initialized empty Git repository in /Users/abhijit/dev/git-lab/002-git-practice/.git/
+[1m[7m%[27m[1m[0m                                                                              [0m[27m[24m[J(base) abhijit@Abhijits-iMac 002-git-practice % [K[?2004h[7mgit config --global init.defau[7ml[7mtBranch[27m[K[A[40C[27mg[27mi[27mt[27m [27mc[27mo[27mn[27mf[27mi[27mg[27m [27m-[27m-[27mg[27ml[27mo[27mb[27ma[27ml[27m [27mi[27mn[27mi[27mt[27m.[27md[27me[27mf[27ma[27mul[27mt[27mB[27mr[27ma[27mn[27mc[27mh[1Cmain[?2004l
+[1m[7m%[27m[1m[0m                                                                              [0m[27m[24m[J(base) abhijit@Abhijits-iMac 002-git-practice % [K[?2004hgit init[8Dls -a     l  [7mgit config --global init.defau[7ml[7mtBranch[27m[K[A[40C[27mg[27mi[27mt[27m [27mc[27mo[27mn[27mf[27mi[27mg[27m [27m-[27m-[27mg[27ml[27mo[27mb[27ma[27ml[27m [27mi[27mn[27mi[27mt[27m.[27md[27me[27mf[27ma[27mul[27mt[27mB[27mr[27ma[27mn[27mc[27mh[1C[?2004l
+[1m[7m%[27m[1m[0m                                                                              [0m[27m[24m[J(base) abhijit@Abhijits-iMac 002-git-practice % [K[?2004hcclear[?2004l
+[H[2J[3J[1m[7m%[27m[1m[0m                                                                              [0m[27m[24m[J(base) abhijit@Abhijits-iMac 002-git-practice % [K[?2004h[7mgit config --global init.defau[7ml[7mtBranch[27m[K[A[40C[27mg[27mi[27mt[27m [27mc[27mo[27mn[27mf[27mi[27mg[27m [27m-[27m-[27mg[27ml[27mo[27mb[27ma[27ml[27m [27mi[27mn[27mi[27mt[27m.[27md[27me[27mf[27ma[27mul[27mt[27mB[27mr[27ma[27mn[27mc[27mh[1C[1C[?2004l
+[1m[7m%[27m[1m[0m                                                                              [0m[27m[24m[J(base) abhijit@Abhijits-iMac 002-git-practice % [K[?2004h[7mgit config --global init.defau[7ml[7mtBranch main[27m[K[A[35C[27mg[27mi[27mt[27m [27mc[27mo[27mn[27mf[27mi[27mg[27m [27m-[27m-[27mg[27ml[27mo[27mb[27ma[27ml[27m [27mi[27mn[27mi[27mt[27m.[27md[27me[27mf[27ma[27mul[27mt[27mB[27mr[27ma[27mn[27mc[27mh[27m [27mm[27ma[27mi[27mn[?2004l
+[1m[7m%[27m[1m[0m                                                                              [0m[27m[24m[J(base) abhijit@Abhijits-iMac 002-git-practice % [K[?2004h[7mgit config --global init.defau[7ml[7mtBranch[27m[K[A[40C[27mg[27mi[27mt[27m [27mc[27mo[27mn[27mf[27mi[27mg[27m [27m-[27m-[27mg[27ml[27mo[27mb[27ma[27ml[27m [27mi[27mn[27mi[27mt[27m.[27md[27me[27mf[27ma[27mul[27mt[27mB[27mr[27ma[27mn[27mc[27mh[?2004l
+main
+[1m[7m%[27m[1m[0m                                                                              [0m[27m[24m[J(base) abhijit@Abhijits-iMac 002-git-practice % [K[?2004hppwd[?2004l
+/Users/abhijit/dev/git-lab/002-git-practice
+[1m[7m%[27m[1m[0m                                                                              [0m[27m[24m[J(base) abhijit@Abhijits-iMac 002-git-practice % [K[?2004h[7mrm -rf .git[27m[11D[27mr[27mm[27m [27m-[27mr[27mf[27m [27m.[27mg[27mi[27mt[?2004l
+[1m[7m%[27m[1m[0m                                                                              [0m[27m[24m[J(base) abhijit@Abhijits-iMac 002-git-practice % [K[?2004hggit status[?2004l
+fatal: not a git repository (or any of the parent directories): .git
+[1m[7m%[27m[1m[0m                                                                              [0m[27m[24m[J(base) abhijit@Abhijits-iMac 002-git-practice % [K[?2004hgit status[10Drm -rf .git[11Dpwd        [8Dgit config --global init.defaultBranch[K[?2004l
+main
+[1m[7m%[27m[1m[0m                                                                              [0m[27m[24m[J(base) abhijit@Abhijits-iMac 002-git-practice % [K[?2004hcclear[?2004l
+[H[2J[3J[1m[7m%[27m[1m[0m                                                                              [0m[27m[24m[J(base) abhijit@Abhijits-iMac 002-git-practice % [K[?2004hggit iin  nit[?2004l
+Initialized empty Git repository in /Users/abhijit/dev/git-lab/002-git-practice/.git/
+[1m[7m%[27m[1m[0m                                                                              [0m[27m[24m[J(base) abhijit@Abhijits-iMac 002-git-practice % [K[?2004hggit status[?2004l
+On branch main
+
+No commits yet
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+	[31mlog.txt[m
+
+nothing added to commit but untracked files present (use "git add" to track)
+[1m[7m%[27m[1m[0m                                                                              [0m[27m[24m[J(base) abhijit@Abhijits-iMac 002-git-practice % [K[?2004hcclear[?2004l
+[H[2J[3J[1m[7m%[27m[1m[0m                                                                              [0m[27m[24m[J(base) abhijit@Abhijits-iMac 002-git-practice % [K[?2004hlls  -a[?2004l
+.	..	.git	log.txt
+[1m[7m%[27m[1m[0m                                                                              [0m[27m[24m[J(base) abhijit@Abhijits-iMac 002-git-practice % [K[?2004hdd  ccd .git[?2004l
+[1m[7m%[27m[1m[0m                                                                              [0m[27m[24m[J(base) abhijit@Abhijits-iMac .git % [K[?2004hlls [?2004l
+config		gk		hooks		objects
+description	HEAD		info		refs
+[1m[7m%[27m[1m[0m                                                                              [0m[27m[24m[J(base) abhijit@Abhijits-iMac .git % [K[?2004hlls - a[?2004l
+ls: -: No such file or directory
+ls: a: No such file or directory
+[1m[7m%[27m[1m[0m                                                                              [0m[27m[24m[J(base) abhijit@Abhijits-iMac .git % [K[?2004hlls - a a[?2004l
+.		description	hooks		refs
+..		gk		info
+config		HEAD		objects
+[1m[7m%[27m[1m[0m                                                                              [0m[27m[24m[J(base) abhijit@Abhijits-iMac .git % [K[?2004hccd ..[?2004l
+[1m[7m%[27m[1m[0m                                                                              [0m[27m[24m[J(base) abhijit@Abhijits-iMac 002-git-practice % [K[?2004hcclear[?2004l
+[H[2J[3J[1m[7m%[27m[1m[0m                                                                              [0m[27m[24m[J(base) abhijit@Abhijits-iMac 002-git-practice % [K[?2004hggit staus  tus[?2004l
+On branch main
+
+No commits yet
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+	[31mhello.js[m
+	[31mlog.txt[m
+	[31mreadme.md[m
+
+nothing added to commit but untracked files present (use "git add" to track)
+[1m[7m%[27m[1m[0m                                                                              [0m[27m[24m[J(base) abhijit@Abhijits-iMac 002-git-practice % [K[?2004hggit add readme.md[?2004l
+[1m[7m%[27m[1m[0m                                                                              [0m[27m[24m[J(base) abhijit@Abhijits-iMac 002-git-practice % [K[?2004hgit add readme.md[13Dstatus       [?2004l
+On branch main
+
+No commits yet
+
+Changes to be committed:
+  (use "git rm --cached <file>..." to unstage)
+	[32mnew file:   readme.md[m
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+	[31mhello.js[m
+	[31mlog.txt[m
+
+[1m[7m%[27m[1m[0m                                                                              [0m[27m[24m[J(base) abhijit@Abhijits-iMac 002-git-practice % [K[?2004hcclear[?2004l
+[H[2J[3J[1m[7m%[27m[1m[0m                                                                              [0m[27m[24m[J(base) abhijit@Abhijits-iMac 002-git-practice % [K[?2004hggit commit  -m 'Add readme.dm  md f [Ki[K[?2004l
+[1m[7m%[27m[1m[0m                                                                              [0m[27m[24m[J(base) abhijit@Abhijits-iMac 002-git-practice % [K[?2004hcleargit status[10Dclear          ggit commin t -, m ' Add             status[?2004l
+On branch main
+
+No commits yet
+
+Changes to be committed:
+  (use "git rm --cached <file>..." to unstage)
+	[32mnew file:   readme.md[m
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+	[31mhello.js[m
+	[31mlog.txt[m
+
+[1m[7m%[27m[1m[0m                                                                              [0m[27m[24m[J(base) abhijit@Abhijits-iMac 002-git-practice % [K[?2004hcclear[?2004l
+[H[2J[3J[1m[7m%[27m[1m[0m                                                                              [0m[27m[24m[J(base) abhijit@Abhijits-iMac 002-git-practice % [K[?2004hggit commit -m 'Add readme.md f [Ki[?2004l
+[1m[7m%[27m[1m[0m                                                                              [0m[27m[24m[J(base) abhijit@Abhijits-iMac 002-git-practice % [K[?2004hcclear[?2004l
+[H[2J[3J[1m[7m%[27m[1m[0m                                                                              [0m[27m[24m[J(base) abhijit@Abhijits-iMac 002-git-practice % [K[?2004hcleargit status[10Dclear        c  ggit commit - m ''A'd'd' 'r'e'a'd'm'e'.'m'd' ' [K[A[77Cf'i'[?2004l
+[1m[7m%[27m[1m[0m                                                                              [0m[27m[24m[J(base) abhijit@Abhijits-iMac 002-git-practice % [K[?2004hggit commit-  -, m 'Add readme.md f [Ki[?2004l
+[1m[7m%[27m[1m[0m                                                                              [0m[27m[24m[J(base) abhijit@Abhijits-iMac 002-git-practice % [K[?2004hggit commit -m ""A"d"d" "r"e"a"d"e"" m"e"."m"d" " [K[A[77Cf"[?2004l
+[1m[7m%[27m[1m[0m                                                                              [0m[27m[24m[J(base) abhijit@Abhijits-iMac 002-git-practice % [K[?2004hggot g  eexit[?2004l
+
+Script done on Fri Jun 12 22:29:50 2026
